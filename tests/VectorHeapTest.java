@@ -23,10 +23,10 @@ public class VectorHeapTest {
     public void removeReturnsPatientsByEmergencyCode() {
         VectorHeap<Paciente> heap = new VectorHeap<>();
 
-        heap.add(new Paciente("Juan Perez", "fractura de pierna", 'C'));
-        heap.add(new Paciente("Maria Ramirez", "apendicitis", 'A'));
-        heap.add(new Paciente("Lorenzo Toledo", "chikunguya", 'E'));
-        heap.add(new Paciente("Carmen Sarmientos", "dolores de parto", 'B'));
+        heap.add(new Paciente("Juan", "fractura de pierna", 'C'));
+        heap.add(new Paciente("Maria", "apendicitis", 'A'));
+        heap.add(new Paciente("Lorenzo", "chikunkuya", 'E'));
+        heap.add(new Paciente("Carmen", "dolores de parto", 'B'));
 
         assertEquals('A', heap.remove().getCodigoEmergencia());
         assertEquals('B', heap.remove().getCodigoEmergencia());
